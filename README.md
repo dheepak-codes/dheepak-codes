@@ -1,30 +1,46 @@
-\<h1 align="center">Dheepak Sagunth\</h1>
+<div align="center">
 
-\<h3 align="center">Aspiring AI Engineer | CSE Undergraduate\</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=180&section=header&text=Dheepak%20Sagunth&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-\<p align="center"> Building intelligent applications and exploring the future of AI. \</p>
+### Aspiring AI Engineer
 
-### About Me
+**CSE Undergraduate | Chennai Institute of Technology | 2029**
 
-- 🎓 CSE @ Chennai Institute of Technology | 2029
-- 🤖 Interested in Generative AI, LLMs and Agentic AI.
-- 🚀 Building practical AI-powered applications.
+Building intelligent applications and exploring the future of AI.
 
-### Tech Stack
+<br>
 
-Python • Java • NumPy • Pandas • Generative AI • RAG • LLMs
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 
-### Featured Projects
-
-- **ResearchPilot** – Multi-Agent AI Research Assistant.
-- **Nova AI** – AI-powered conversational assistant.
-
-### Currently Learning
-
-AI Engineering | DSA | Backend Development
+</div>
 
 ---
 
-\<p align="center">
-\<i>Learn. Build. Innovate.\</i>
-\</p>
+### ABOUT ME
+
+- 🎓 Computer Science Engineering Student.
+- 🤖 Interested in Generative AI, LLMs and Agentic AI.
+- 🚀 Building practical AI-powered applications.
+- 📚 Constantly learning and improving.
+
+### TECH STACK
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,git,github,vscode&theme=dark"/>
+</p>
+
+### CURRENTLY EXPLORING
+
+<p align="center">
+`AI Engineering` · `LLMs` · `RAG` · `DSA` · `Agentic AI`
+</p>
+
+---
+
+<div align="center">
+
+### BUILD. LEARN. INNOVATE.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=100&section=footer" width="100%"/>
+
+</div>
